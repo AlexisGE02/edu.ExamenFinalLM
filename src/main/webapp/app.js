@@ -4,6 +4,9 @@
 function cargarDatos(){
 	//Me ha faltado cargar los datos
 }
+/**
+ * Clase Coche que guarda los atributos
+ */
 class coche{
 	constructor(matricula,modelo,precio,fechaItv){
 		this.matricula = matricula;
@@ -16,6 +19,10 @@ class coche{
 }
 
 let listaFlota=[];
+
+/**
+ * La calse que alberga la funcionalidad para añadir los coches a la flota y flitrarlos
+ */
 class flota{
 	
 	
@@ -127,8 +134,8 @@ botonVips.addEventListener('click', flota.calcularTotalPremiums);
 botonTodos.addEventListener('click', flota.agregarAFlota);
 botonTodos.addEventListener('click', flota.calcularTotal);
 
-l
 
+// Funcion importada Que valida que la matricula sea correcta en formato y contenido
 function validarMatriculaEmpresa(matricula) {
     console.log("Conectando con servidor de Tráfico para validar matricula...");
 
